@@ -1,2 +1,82 @@
-# topp-addons
-Topp addons for WoW Forever - downloads for Topp Addon Manager
+<p align="center"><img src="images/manager.png" width="96" alt=""></p>
+
+<h1 align="center">Topp Addons for WoW Forever</h1>
+
+<p align="center">10 handmade addons for <b>WoW Forever</b>, and a small manager that installs them and keeps them up to date.</p>
+
+<p align="center">
+  <a href="https://github.com/Thrakal/wow-topp-addons/releases/latest/download/Topp-Addon-Manager.zip"><b>&#11015;&#65039; Download Topp Addon Manager</b></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Thrakal/wow-topp-addons/releases/latest">What's new</a>
+  &nbsp;&middot;&nbsp;
+  <a href="#the-addons">The addons</a>
+</p>
+
+<p align="center">
+  <img alt="Latest release" src="https://img.shields.io/github/v/release/Thrakal/wow-topp-addons?label=latest&style=flat-square">
+  <img alt="Downloads" src="https://img.shields.io/github/downloads/Thrakal/wow-topp-addons/total?style=flat-square">
+  <img alt="Windows" src="https://img.shields.io/badge/manager-Windows-148EFF?style=flat-square">
+</p>
+
+<p align="center"><img src="images/screenshot.png" width="860" alt="Topp Addon Manager"></p>
+
+## Get started
+
+1. **Download** [Topp-Addon-Manager.zip](https://github.com/Thrakal/wow-topp-addons/releases/latest/download/Topp-Addon-Manager.zip) and unzip it somewhere you keep things, for example *Documents*. Not *Program Files*: the manager updates itself in that folder.
+2. **Start** `Topp Addon Manager.exe`. The first time, Windows may say *"Windows protected your PC"*: click **More info** and **Run anyway**. The launcher isn't code-signed; it only starts the PowerShell script next to it, which you can read.
+3. **Install.** The manager finds your WoW Forever folder by itself. Pick an addon and press **Install**. Under the gear icon you can point it to the right folder if it guessed wrong.
+4. **Play.** Close the game while you install or update, or type `/reload` in game afterwards.
+
+## Staying up to date
+
+Every time the manager starts, and when you press **Refresh**, it checks the latest release here:
+
+- **Addon updates** show in the **Updates** tab with the new version, and **Update all** installs them in one go.
+- **New addons** appear as *Not installed*, with a description of what they do.
+- **A new manager** asks whether to update itself, and restarts as the new version.
+
+You never need to come back to this page: just keep the manager.
+
+## The addons
+
+| | Addon | What it does |
+|:-:|---|---|
+| <img src="images/ToppBestiary.png" width="44" alt=""> | **Topp Bestiary**<br><sub>v1.80</sub> | Topp's creature catalogue for Azeroth: hunt every beast zone by zone, master it at 30 kills and find the rare silver, gold and shiny (1 in 300) coats. Based on Field Guide Forever by cjber (GPL-3.0). |
+| <img src="images/ToppCombatText.png" width="44" alt=""> | **Topp Combat Text**<br><sub>v1.28</sub> | Lightweight damage numbers on enemy nameplates with your own font, colours and animations (WoW Forever). |
+| <img src="images/ToppCompass.png" width="44" alt=""> | **Topp Compass**<br><sub>v1.5.1</sub> | A compass strip at the top of the screen: the way you face, the cardinal points, your nearest quests, the active quest and the map pin you track, with their distance, and your party members. |
+| <img src="images/ToppFishing.png" width="44" alt=""> | **Topp Fishing**<br><sub>v1.5.1</sub> | One press equips your best fishing pole and casts; your weapons are re-equipped automatically when you stop fishing. |
+| <img src="images/ToppNameplates.png" width="44" alt=""> | **Topp Nameplates**<br><sub>v1.16</sub> | Health numbers/percent, quest icons and Rogue combo points on nameplates, plus custom NPC Names presets (WoW Forever). |
+| <img src="images/ToppPlayerMenu.png" width="44" alt=""> | **Topp Player Menu**<br><sub>v1.3.4</sub> | Right-click another player in the world to get a menu with Trade, Invite, Follow, Whisper, Emotes and more (WoW Forever). |
+| <img src="images/ToppPoison.png" width="44" alt=""> | **Topp Poison**<br><sub>v1.4</sub> | Two small buttons that put your chosen poison on your main hand and off hand with one click, with a timer that shows when each runs out. |
+| <img src="images/ToppProfessions.png" width="44" alt=""> | **Topp Professions**<br><sub>v1.33</sub> | Shows where each recipe turns orange, yellow, green and grey on a bar under the recipe, the exact skill-up chance next to every recipe in the list, and a shopping list with the materials for the recipes you add. |
+| <img src="images/ToppQoLTweaks.png" width="44" alt=""> | **Topp QoL Tweaks**<br><sub>v0.2</sub> | Small quality-of-life tweaks for WoW Forever, collected in one addon. Empty for now; new tweaks are added here over time. |
+| <img src="images/ToppTalents.png" width="44" alt=""> | **Topp Talents**<br><sub>v1.27</sub> | Suggests the order to spend talent points in for your class and spec, with marks and a plan panel in the talent tree. /talentplan |
+
+## Questions
+
+<details><summary><b>Where are the addons installed?</b></summary><br>
+
+In the game's own AddOns folder, usually `World of Warcraft\_forever_\Interface\AddOns`. The path is shown at the top of the manager.
+</details>
+
+<details><summary><b>How do I remove an addon?</b></summary><br>
+
+Select it and press **Remove**. The folder goes to the Recycle Bin, and your saved settings in the game are kept, so reinstalling brings everything back.
+</details>
+
+<details><summary><b>Is it safe?</b></summary><br>
+
+The addons are plain Lua files for the game, and the manager is one readable PowerShell script with a tiny launcher. Every download is checked against the SHA-256 checksum in the release's `manifest.json` before it is installed.
+</details>
+
+<details><summary><b>Can I install an addon without the manager?</b></summary><br>
+
+Yes. Every release has a .zip per addon under [Assets](https://github.com/Thrakal/wow-topp-addons/releases/latest). Unzip it into your AddOns folder. You won't get updates automatically that way.
+</details>
+
+## Credits
+
+- **Topp Bestiary**: Field Guide Forever 0.8.31 by cjber, https://github.com/cjber/field-guide-forever. License: GPL-3.0-or-later.
+- **Topp Talents**: Talent plans from Polestar (https://github.com/fitzforge/polestar, GPL-3.0-only), picks from foreverdb.net.
+
+<sub>Last release: 28 November 2026 (`r2026.11.28-1156`), manager 2.0.0. This page is generated by the publish script.</sub>
