@@ -5,7 +5,7 @@
 <p align="center">10 handmade addons for <b>WoW Forever</b>, and a small manager that installs them and keeps them up to date.</p>
 
 <p align="center">
-  <a href="https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.1.0/Topp-Addon-Manager.zip"><b>&#11015;&#65039; Download Topp Addon Manager</b></a>
+  <a href="https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.1.1/Topp-Addon-Manager.zip"><b>&#11015;&#65039; Download Topp Addon Manager</b></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/Thrakal/wow-topp-addons/releases">What's new</a>
   &nbsp;&middot;&nbsp;
@@ -22,7 +22,7 @@
 
 ## Get started
 
-1. **Download** [Topp-Addon-Manager.zip](https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.1.0/Topp-Addon-Manager.zip) and unzip it somewhere you keep things, for example *Documents*. Not *Program Files*: the manager updates itself in that folder.
+1. **Download** [Topp-Addon-Manager.zip](https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.1.1/Topp-Addon-Manager.zip) and unzip it somewhere you keep things, for example *Documents*. Not *Program Files*: the manager updates itself in that folder.
 2. **Start** `Topp Addon Manager.exe`. The first time, Windows may say *"Windows protected your PC"*: click **More info** and **Run anyway**. The launcher isn't code-signed; it only starts the PowerShell script next to it, which you can read.
 3. **Install.** The manager finds your WoW Forever folder by itself. Pick an addon and press **Install**. Under the gear icon you can point it to the right folder if it guessed wrong.
 4. **Play.** Close the game while you install or update, or type `/reload` in game afterwards.
@@ -41,16 +41,16 @@ You never need to come back to this page: just keep the manager.
 
 | Addon | What it does |
 |:-:|---|
-| <img src="images/ToppBestiary.png" width="48" height="48" alt=""><br>**Topp Bestiary**<br><sub>v1.0.81</sub> | Topp's creature catalogue for Azeroth: hunt every beast zone by zone, master it at 30 kills and find the rare silver, gold and shiny (1 in 300) coats. Based on Field Guide Forever by cjber (GPL-3.0).<br><sub>Needs QuestieDB 1.1.6, which the manager installs with it (the version it's tested with).</sub> |
-| <img src="images/ToppCombatText.png" width="48" height="48" alt=""><br>**Topp Combat Text**<br><sub>v1.0.28</sub> | Lightweight damage numbers on enemy nameplates with your own font, colours and animations (WoW Forever). |
-| <img src="images/ToppCompass.png" width="48" height="48" alt=""><br>**Topp Compass**<br><sub>v1.5.1</sub> | A compass strip at the top of the screen: the way you face, the cardinal points, your nearest quests, the active quest and the map pin you track, with their distance, and your party members. |
-| <img src="images/ToppFishing.png" width="48" height="48" alt=""><br>**Topp Fishing**<br><sub>v1.5.1</sub> | One press equips your best fishing pole and casts; your weapons are re-equipped automatically when you stop fishing. |
-| <img src="images/ToppNameplates.png" width="48" height="48" alt=""><br>**Topp Nameplates**<br><sub>v1.0.16</sub> | Health numbers/percent, quest icons and Rogue combo points on nameplates, plus custom NPC Names presets (WoW Forever). |
-| <img src="images/ToppPlayerMenu.png" width="48" height="48" alt=""><br>**Topp Player Menu**<br><sub>v1.3.4</sub> | Right-click another player in the world to get a menu with Trade, Invite, Follow, Whisper, Emotes and more (WoW Forever). |
-| <img src="images/ToppPoison.png" width="48" height="48" alt=""><br>**Topp Poison**<br><sub>v1.0.4</sub> | Two small buttons that put your chosen poison on your main hand and off hand with one click, with a timer that shows when each runs out. |
-| <img src="images/ToppProfessions.png" width="48" height="48" alt=""><br>**Topp Professions**<br><sub>v1.0.33</sub> | Shows where each recipe turns orange, yellow, green and grey on a bar under the recipe, the exact skill-up chance next to every recipe in the list, and a shopping list with the materials for the recipes you add. |
-| <img src="images/ToppQoLTweaks.png" width="48" height="48" alt=""><br>**Topp QoL Tweaks**<br><sub>v0.0.2</sub> | Small quality-of-life tweaks for WoW Forever, collected in one addon. Empty for now; new tweaks are added here over time. |
-| <img src="images/ToppTalents.png" width="48" height="48" alt=""><br>**Topp Talents**<br><sub>v1.0.27</sub> | Suggests the order to spend talent points in for your class and spec, with marks and a plan panel in the talent tree. /talentplan |
+| <img src="images/ToppBestiary.png" width="48" height="48" alt=""><br>**Topp Bestiary**<br><sub>v1.1.0</sub> | Topp's creature catalogue for Azeroth: hunt every beast zone by zone, master it at 30 kills and find the rare silver, gold and shiny (1 in 300) coats. Based on Field Guide Forever by cjber (GPL-3.0).<br><sub>Needs QuestieDB 1.1.6, which the manager installs with it (the version it's tested with).</sub> |
+| <img src="images/ToppCombatText.png" width="48" height="48" alt=""><br>**Topp Combat Text**<br><sub>v1.1.0</sub> | Lightweight damage numbers on enemy nameplates with your own font, colours and animations (WoW Forever). |
+| <img src="images/ToppCompass.png" width="48" height="48" alt=""><br>**Topp Compass**<br><sub>v1.6.0</sub> | A compass strip at the top of the screen: the way you face, the cardinal points, your nearest quests, the active quest and the map pin you track, with their distance, and your party members. |
+| <img src="images/ToppFishing.png" width="48" height="48" alt=""><br>**Topp Fishing**<br><sub>v1.6.0</sub> | One press equips your best fishing pole and casts; your weapons are re-equipped automatically when you stop fishing. |
+| <img src="images/ToppNameplates.png" width="48" height="48" alt=""><br>**Topp Nameplates**<br><sub>v1.1.0</sub> | Health numbers/percent, quest icons and Rogue combo points on nameplates, plus custom NPC Names presets (WoW Forever). |
+| <img src="images/ToppPlayerMenu.png" width="48" height="48" alt=""><br>**Topp Player Menu**<br><sub>v1.4.0</sub> | Right-click another player in the world to get a menu with Trade, Invite, Follow, Whisper, Emotes and more (WoW Forever). |
+| <img src="images/ToppPoison.png" width="48" height="48" alt=""><br>**Topp Poison**<br><sub>v1.1.0</sub> | Two small buttons that put your chosen poison on your main hand and off hand with one click, with a timer that shows when each runs out. |
+| <img src="images/ToppProfessions.png" width="48" height="48" alt=""><br>**Topp Professions**<br><sub>v1.1.0</sub> | Shows where each recipe turns orange, yellow, green and grey on a bar under the recipe, the exact skill-up chance next to every recipe in the list, and a shopping list with the materials for the recipes you add. |
+| <img src="images/ToppQoLTweaks.png" width="48" height="48" alt=""><br>**Topp QoL Tweaks**<br><sub>v0.1.0</sub> | Small quality-of-life tweaks for WoW Forever, collected in one addon. Empty for now; new tweaks are added here over time. |
+| <img src="images/ToppTalents.png" width="48" height="48" alt=""><br>**Topp Talents**<br><sub>v1.1.0</sub> | Suggests the order to spend talent points in for your class and spec, with marks and a plan panel in the talent tree. /talentplan |
 
 ## Questions
 
@@ -76,8 +76,8 @@ Yes. Every addon version has its own release under [Releases](https://github.com
 
 ## Credits
 
-- **Topp Bestiary**: Field Guide Forever 0.8.31 by cjber, https://github.com/cjber/field-guide-forever. License: GPL-3.0-or-later.
+- **Topp Bestiary**: Field Guide Forever by cjber. License: GPL-3.0-or-later.
 - **Topp Talents**: Talent plans from Polestar (https://github.com/fitzforge/polestar, GPL-3.0-only), picks from foreverdb.net.
 - **QuestieDB** (https://github.com/Questie/QuestieDB): The quest and creature database by the Questie team, which Topp Bestiary reads its creatures from. The manager downloads it from its own releases. License: GPL-3.0.
 
-<sub>Updated 28 November 2026. Manager 1.1.0. This page is generated by the publish script.</sub>
+<sub>Updated 28 November 2026. Manager 1.1.1. This page is generated by the publish script.</sub>
