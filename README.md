@@ -41,16 +41,16 @@ You never need to come back to this page: just keep the manager.
 
 | Addon | What it does |
 |:-:|---|
-| <img src="images/ToppBestiary.png" width="48" height="48" alt=""><br>**Topp Bestiary**<br><sub>v1.80</sub> | Topp's creature catalogue for Azeroth: hunt every beast zone by zone, master it at 30 kills and find the rare silver, gold and shiny (1 in 300) coats. Based on Field Guide Forever by cjber (GPL-3.0). |
-| <img src="images/ToppCombatText.png" width="48" height="48" alt=""><br>**Topp Combat Text**<br><sub>v1.28</sub> | Lightweight damage numbers on enemy nameplates with your own font, colours and animations (WoW Forever). |
+| <img src="images/ToppBestiary.png" width="48" height="48" alt=""><br>**Topp Bestiary**<br><sub>v1.0.80</sub> | Topp's creature catalogue for Azeroth: hunt every beast zone by zone, master it at 30 kills and find the rare silver, gold and shiny (1 in 300) coats. Based on Field Guide Forever by cjber (GPL-3.0). |
+| <img src="images/ToppCombatText.png" width="48" height="48" alt=""><br>**Topp Combat Text**<br><sub>v1.0.28</sub> | Lightweight damage numbers on enemy nameplates with your own font, colours and animations (WoW Forever). |
 | <img src="images/ToppCompass.png" width="48" height="48" alt=""><br>**Topp Compass**<br><sub>v1.5.1</sub> | A compass strip at the top of the screen: the way you face, the cardinal points, your nearest quests, the active quest and the map pin you track, with their distance, and your party members. |
 | <img src="images/ToppFishing.png" width="48" height="48" alt=""><br>**Topp Fishing**<br><sub>v1.5.1</sub> | One press equips your best fishing pole and casts; your weapons are re-equipped automatically when you stop fishing. |
-| <img src="images/ToppNameplates.png" width="48" height="48" alt=""><br>**Topp Nameplates**<br><sub>v1.16</sub> | Health numbers/percent, quest icons and Rogue combo points on nameplates, plus custom NPC Names presets (WoW Forever). |
+| <img src="images/ToppNameplates.png" width="48" height="48" alt=""><br>**Topp Nameplates**<br><sub>v1.0.16</sub> | Health numbers/percent, quest icons and Rogue combo points on nameplates, plus custom NPC Names presets (WoW Forever). |
 | <img src="images/ToppPlayerMenu.png" width="48" height="48" alt=""><br>**Topp Player Menu**<br><sub>v1.3.4</sub> | Right-click another player in the world to get a menu with Trade, Invite, Follow, Whisper, Emotes and more (WoW Forever). |
-| <img src="images/ToppPoison.png" width="48" height="48" alt=""><br>**Topp Poison**<br><sub>v1.4</sub> | Two small buttons that put your chosen poison on your main hand and off hand with one click, with a timer that shows when each runs out. |
-| <img src="images/ToppProfessions.png" width="48" height="48" alt=""><br>**Topp Professions**<br><sub>v1.33</sub> | Shows where each recipe turns orange, yellow, green and grey on a bar under the recipe, the exact skill-up chance next to every recipe in the list, and a shopping list with the materials for the recipes you add. |
-| <img src="images/ToppQoLTweaks.png" width="48" height="48" alt=""><br>**Topp QoL Tweaks**<br><sub>v0.2</sub> | Small quality-of-life tweaks for WoW Forever, collected in one addon. Empty for now; new tweaks are added here over time. |
-| <img src="images/ToppTalents.png" width="48" height="48" alt=""><br>**Topp Talents**<br><sub>v1.27</sub> | Suggests the order to spend talent points in for your class and spec, with marks and a plan panel in the talent tree. /talentplan |
+| <img src="images/ToppPoison.png" width="48" height="48" alt=""><br>**Topp Poison**<br><sub>v1.0.4</sub> | Two small buttons that put your chosen poison on your main hand and off hand with one click, with a timer that shows when each runs out. |
+| <img src="images/ToppProfessions.png" width="48" height="48" alt=""><br>**Topp Professions**<br><sub>v1.0.33</sub> | Shows where each recipe turns orange, yellow, green and grey on a bar under the recipe, the exact skill-up chance next to every recipe in the list, and a shopping list with the materials for the recipes you add. |
+| <img src="images/ToppQoLTweaks.png" width="48" height="48" alt=""><br>**Topp QoL Tweaks**<br><sub>v0.0.2</sub> | Small quality-of-life tweaks for WoW Forever, collected in one addon. Empty for now; new tweaks are added here over time. |
+| <img src="images/ToppTalents.png" width="48" height="48" alt=""><br>**Topp Talents**<br><sub>v1.0.27</sub> | Suggests the order to spend talent points in for your class and spec, with marks and a plan panel in the talent tree. /talentplan |
 
 ## Questions
 
