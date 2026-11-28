@@ -41,7 +41,7 @@ You never need to come back to this page: just keep the manager.
 
 | Addon | What it does |
 |:-:|---|
-| <img src="images/ToppAHPrices.png" width="48" height="48" alt=""><br>**Topp AH Prices**<br><sub>v1.0.52</sub> | Scans the auction house for prices and shows them on your items and in the profession window: what a recipe costs to make and whether it sells at a profit. It never buys or sells anything. |
+| <img src="images/ToppAHPrices.png" width="48" height="48" alt=""><br>**Topp AH Prices**<br><sub>v1.0.53</sub> | Scans the auction house for prices and shows them on your items and in the profession window: what a recipe costs to make and whether it sells at a profit. It never buys or sells anything. |
 | <img src="images/ToppBestiary.png" width="48" height="48" alt=""><br>**Topp Bestiary**<br><sub>v1.2.0</sub> | Topp's creature catalogue for Azeroth: hunt every beast zone by zone, master it at 30 kills and find the rare silver, gold and shiny (1 in 300) coats. Based on Field Guide Forever by cjber (GPL-3.0).<br><sub>Needs QuestieDB 1.1.7, which the manager installs with it (the version it's tested with).</sub> |
 | <img src="images/ToppCombatText.png" width="48" height="48" alt=""><br>**Topp Combat Text**<br><sub>v1.1.0</sub> | Lightweight damage numbers on enemy nameplates with your own font, colours and animations (WoW Forever). |
 | <img src="images/ToppCompass.png" width="48" height="48" alt=""><br>**Topp Compass**<br><sub>v1.6.0</sub> | A compass strip at the top of the screen: the way you face, the cardinal points, your nearest quests, the active quest and the map pin you track, with their distance, and your party members. |
