@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "published":  "2026-11-28T14:09:37Z",
+    "published":  "2026-11-28T14:32:41Z",
     "manager":  {
                     "version":  "1.3.0",
                     "tag":  "manager-v1.3.0",
@@ -13,7 +13,7 @@
                                        {
                                            "name":  "ToppBestiary",
                                            "title":  "Topp Bestiary",
-                                           "version":  "1.1.0",
+                                           "version":  "1.2.0",
                                            "summary":  "Catalogue every beast zone by zone and hunt the rare coats.",
                                            "notes":  "Topp\u0027s creature catalogue for Azeroth: hunt every beast zone by zone, master it at 30 kills and find the rare silver, gold and shiny (1 in 300) coats. Based on Field Guide Forever by cjber (GPL-3.0).",
                                            "original":  "Field Guide Forever by cjber",
@@ -26,17 +26,17 @@
 
                                                        ],
                                            "icon":  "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",
-                                           "tag":  "forever-ToppBestiary-v1.1.0",
-                                           "file":  "forever-ToppBestiary-1.1.0.zip",
+                                           "tag":  "forever-ToppBestiary-v1.2.0",
+                                           "file":  "forever-ToppBestiary-1.2.0.zip",
                                            "requires":  [
                                                             {
                                                                 "name":  "QuestieDB",
-                                                                "version":  "1.1.6"
+                                                                "version":  "1.1.7"
                                                             }
                                                         ],
-                                           "url":  "https://github.com/Thrakal/wow-topp-addons/releases/download/forever-ToppBestiary-v1.1.0/forever-ToppBestiary-1.1.0.zip",
-                                           "sha256":  "77B2A9F1713671BC1EB434E738AF80C4BFA437C5C39D40ED50D73CCC6A881E71",
-                                           "size":  1163729
+                                           "url":  "https://github.com/Thrakal/wow-topp-addons/releases/download/forever-ToppBestiary-v1.2.0/forever-ToppBestiary-1.2.0.zip",
+                                           "sha256":  "EAF96074BA44C4CB1D56C65803B2E9F48B312AC306DDF788909543BFF4C21E47",
+                                           "size":  1167437
                                        },
                                        {
                                            "name":  "ToppCombatText",
@@ -265,12 +265,10 @@
                                            "license":  "GPL-3.0",
                                            "url":  "https://github.com/Questie/QuestieDB/releases/download/v{version}/QuestieDB-{version}-Forever.zip",
                                            "sha256":  {
-                                                          "1.1.7":  "516AE36419D5AC7C9876B8775233BABD11A7039E984B711D3AFACADDAD04E171",
-                                                          "1.1.6":  "4D3E043E3C8D28014EC6F5D4D894D476769E1BE99D060A174E14CA46038EBE50"
+                                                          "1.1.7":  "516AE36419D5AC7C9876B8775233BABD11A7039E984B711D3AFACADDAD04E171"
                                                       },
                                            "size":  {
-                                                        "1.1.7":  8358058,
-                                                        "1.1.6":  8542056
+                                                        "1.1.7":  8358058
                                                     }
                                        }
                      }
