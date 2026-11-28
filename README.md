@@ -4,9 +4,9 @@
 
 <p align="center">10 handmade addons for <b>WoW Forever</b>, and a small manager that installs them and keeps them up to date.</p>
 
+<p align="center"><a href="https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.3.3/Topp-Addon-Manager.zip"><img src="images/download.png" width="398" alt="Download Topp Addon Manager"></a></p>
+
 <p align="center">
-  <a href="https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.3.3/Topp-Addon-Manager.zip"><b>&#11015;&#65039; Download Topp Addon Manager</b></a>
-  &nbsp;&middot;&nbsp;
   <a href="https://github.com/Thrakal/wow-topp-addons/releases">What's new</a>
   &nbsp;&middot;&nbsp;
   <a href="#the-addons">The addons</a>
