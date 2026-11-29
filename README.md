@@ -4,7 +4,7 @@
 
 <p align="center">11 handmade addons for <b>WoW Forever</b>, and a small manager that installs them and keeps them up to date.</p>
 
-<p align="center"><a href="https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.3.4/Topp-Addon-Manager.zip"><img src="images/download.png" width="398" alt="Download Topp Addon Manager"></a></p>
+<p align="center"><a href="https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.3.6/Topp-Addon-Manager.zip"><img src="images/download.png" width="398" alt="Download Topp Addon Manager"></a></p>
 
 <p align="center">
   <a href="https://github.com/Thrakal/wow-topp-addons/releases">What's new</a>
@@ -22,7 +22,7 @@
 
 ## Get started
 
-1. **Download** [Topp-Addon-Manager.zip](https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.3.4/Topp-Addon-Manager.zip) and unzip it somewhere you keep things, for example *Documents*. Not *Program Files*: the manager updates itself in that folder.
+1. **Download** [Topp-Addon-Manager.zip](https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.3.6/Topp-Addon-Manager.zip) and unzip it somewhere you keep things, for example *Documents*. Not *Program Files*: the manager updates itself in that folder.
 2. **Start** `Topp Addon Manager.exe`. The first time, Windows may say *"Windows protected your PC"*: click **More info** and **Run anyway**. The launcher isn't code-signed; it only starts the PowerShell script next to it, which you can read.
 3. **Install.** The manager finds your WoW Forever folder by itself. Pick an addon and press **Install**. Under the gear icon you can point it to the right folder if it guessed wrong.
 4. **Play.** Close the game while you install or update, or type `/reload` in game afterwards.
@@ -42,7 +42,7 @@ You never need to come back to this page: just keep the manager.
 | Addon | What it does |
 |:-:|---|
 | <img src="images/ToppAHPrices.png" width="48" height="48" alt=""><br>**Topp AH Prices**<br><sub>v1.0.53</sub> | Scans the auction house for prices and shows them on your items and in the profession window: what a recipe costs to make and whether it sells at a profit. It never buys or sells anything. |
-| <img src="images/ToppBestiary.png" width="48" height="48" alt=""><br>**Topp Bestiary**<br><sub>v1.2.0</sub> | Topp's creature catalogue for Azeroth: hunt every beast zone by zone, master it at 30 kills and find the rare silver, gold and shiny (1 in 300) coats. Based on Field Guide Forever by cjber (GPL-3.0).<br><sub>Needs QuestieDB 1.1.7, which the manager installs with it (the version it's tested with).</sub> |
+| <img src="images/ToppBestiary.png" width="48" height="48" alt=""><br>**Topp Bestiary**<br><sub>v1.5.7</sub> | Topp's creature catalogue for Azeroth: hunt every beast zone by zone, master it at 20 kills and find the rare silver, gold and shiny (1 in 300) coats. Based on Field Guide Forever by cjber (GPL-3.0).<br><sub>Needs QuestieDB 1.1.7, which the manager installs with it (the version it's tested with).</sub> |
 | <img src="images/ToppCombatText.png" width="48" height="48" alt=""><br>**Topp Combat Text**<br><sub>v1.1.0</sub> | Lightweight damage numbers on enemy nameplates with your own font, colours and animations (WoW Forever). |
 | <img src="images/ToppCompass.png" width="48" height="48" alt=""><br>**Topp Compass**<br><sub>v1.6.0</sub> | A compass strip at the top of the screen: the way you face, the cardinal points, your nearest quests, the active quest and the map pin you track, with their distance, and your party members. |
 | <img src="images/ToppFishing.png" width="48" height="48" alt=""><br>**Topp Fishing**<br><sub>v1.6.2</sub> | One press equips your best fishing pole and casts; your weapons are re-equipped automatically when you stop fishing. |
@@ -50,7 +50,7 @@ You never need to come back to this page: just keep the manager.
 | <img src="images/ToppPlayerMenu.png" width="48" height="48" alt=""><br>**Topp Player Menu**<br><sub>v1.4.0</sub> | Right-click another player in the world to get a menu with Trade, Invite, Follow, Whisper, Emotes and more (WoW Forever). |
 | <img src="images/ToppPoison.png" width="48" height="48" alt=""><br>**Topp Poison**<br><sub>v1.1.0</sub> | Two small buttons that put your chosen poison on your main hand and off hand with one click, with a timer that shows when each runs out. |
 | <img src="images/ToppProfessions.png" width="48" height="48" alt=""><br>**Topp Professions**<br><sub>v1.1.4</sub> | Shows where each recipe turns orange, yellow, green and grey on a bar under the recipe, the exact skill-up chance next to every recipe in the list, and a shopping list with the materials for the recipes you add. |
-| <img src="images/ToppQoLTweaks.png" width="48" height="48" alt=""><br>**Topp QoL Tweaks**<br><sub>v1.0.0</sub> | Small quality-of-life tweaks for WoW Forever, collected in one addon. Currently: open/close the reagent bag together with the backpack. Settings: /qol. |
+| <img src="images/ToppQoLTweaks.png" width="48" height="48" alt=""><br>**Topp QoL Tweaks**<br><sub>v1.0.2</sub> | Small quality-of-life tweaks for WoW Forever, collected in one addon. Reagent bag opens/closes with the backpack; Danish flags rain down when someone in your party writes "tillykke" and your name. Settings: /qol. Test the flags: /qol tillykke. |
 | <img src="images/ToppTalents.png" width="48" height="48" alt=""><br>**Topp Talents**<br><sub>v1.1.0</sub> | Suggests the order to spend talent points in for your class and spec, with marks and a plan panel in the talent tree. /talentplan |
 
 ## Questions
@@ -81,4 +81,4 @@ Yes. Every addon version has its own release under [Releases](https://github.com
 - **Topp Talents**: Talent plans from Polestar (https://github.com/fitzforge/polestar, GPL-3.0-only), picks from foreverdb.net.
 - **QuestieDB** (https://github.com/Questie/QuestieDB): The quest and creature database by the Questie team, which Topp Bestiary reads its creatures from. The manager downloads it from its own releases. License: GPL-3.0.
 
-<sub>Updated 28 November 2026. Manager 1.3.4. This page is generated by the publish script.</sub>
+<sub>Updated 29 November 2026. Manager 1.3.6. This page is generated by the publish script.</sub>
