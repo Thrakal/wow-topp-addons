@@ -1,12 +1,12 @@
 {
     "schema":  1,
-    "published":  "2026-11-29T11:54:32Z",
+    "published":  "2026-11-29T12:39:08Z",
     "manager":  {
-                    "version":  "1.3.6",
-                    "tag":  "manager-v1.3.6",
-                    "url":  "https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.3.6/AddonManager.ps1",
-                    "sha256":  "3F8346519CF12EC7051A08933A26527553509FEC4F2AF9CE7A2E35983A85641C",
-                    "package":  "https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.3.6/Topp-Addon-Manager.zip"
+                    "version":  "1.3.9",
+                    "tag":  "manager-v1.3.9",
+                    "url":  "https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.3.9/AddonManager.ps1",
+                    "sha256":  "CF20739146B064B47FB38B3F61C93B9DD3EF95A7DFF351B429902CB64E6C7D35",
+                    "package":  "https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.3.9/Topp-Addon-Manager.zip"
                 },
     "versions":  {
                      "_forever_":  [
