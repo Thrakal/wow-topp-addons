@@ -2,7 +2,7 @@
 
 <h1 align="center">Topp Addons for WoW Forever</h1>
 
-<p align="center">11 handmade addons for <b>WoW Forever</b>, and a small manager that installs them and keeps them up to date.</p>
+<p align="center">15 handmade addons for <b>WoW Forever</b>, and a small manager that installs them and keeps them up to date.</p>
 
 <p align="center"><a href="https://github.com/Thrakal/wow-topp-addons/releases/download/manager-v1.3.10/Topp-Addon-Manager-1.3.10.zip"><img src="images/download.png" width="398" alt="Download Topp Addon Manager"></a></p>
 
@@ -41,17 +41,21 @@ You never need to come back to this page: just keep the manager.
 
 | Addon | What it does |
 |:-:|---|
-| <img src="images/ToppAHPrices.png" width="48" height="48" alt=""><br>**Topp AH Prices**<br><sub>v1.1.0</sub> | Know what everything is worth. Scan the auction house once and see prices right on your item tooltips, plus what each recipe costs to make and whether it sells for a profit. It only reads prices, so it never buys or sells anything for you. |
-| <img src="images/ToppBestiary.png" width="48" height="48" alt=""><br>**Topp Bestiary**<br><sub>v1.5.10</sub> | Turn every fight into a collection. Discover creatures zone by zone, master them to unlock their loot and lore, and keep an eye out for rare silver, gold and shiny variants. Every new find is celebrated with a big discovery banner. Based on Field Guide Forever by cjber.<br><sub>Needs QuestieDB 1.1.7, which the manager installs with it (the version it's tested with).</sub> |
-| <img src="images/ToppCombatText.png" width="48" height="48" alt=""><br>**Topp Combat Text**<br><sub>v1.1.0</sub> | Watch your hits land. Clean, lightweight damage numbers pop up over your enemies, styled the way you like with your own font, colours and animations. |
+| <img src="images/ToppAHPrices.png" width="48" height="48" alt=""><br>**Topp AH Prices**<br><sub>v1.1.5</sub> | Know what everything is worth. Scan the auction house once and see prices right on your item tooltips, plus what each recipe costs to make and whether it sells for a profit. It only reads prices, so it never buys or sells anything for you. |
+| <img src="images/ToppBestiary.png" width="48" height="48" alt=""><br>**Topp Bestiary**<br><sub>v1.5.11</sub> | Turn every fight into a collection. Discover creatures zone by zone, master them to unlock their loot and lore, and keep an eye out for rare silver, gold and shiny variants. Every new find is celebrated with a big discovery banner. Based on Field Guide Forever by cjber.<br><sub>Needs QuestieDB 1.1.7, which the manager installs with it (the version it's tested with).</sub> |
+| <img src="images/ToppCombatText.png" width="48" height="48" alt=""><br>**Topp Combat Text**<br><sub>v1.2.0</sub> | Watch your hits land. Clean, lightweight damage numbers pop up over your enemies, styled the way you like with your own font, colours and animations. |
 | <img src="images/ToppCompass.png" width="48" height="48" alt=""><br>**Topp Compass**<br><sub>v1.6.0</sub> | Never lose your way. A sleek compass across the top of your screen shows where you are heading, your nearest quests, your map pin and your party, with the distance to each. |
-| <img src="images/ToppFishing.png" width="48" height="48" alt=""><br>**Topp Fishing**<br><sub>v1.6.3</sub> | Fishing made effortless. One key grabs your best fishing pole and casts, and when you are done your weapons are back in your hands automatically. |
+| <img src="images/ToppCookbook.png" width="48" height="48" alt=""><br>**Topp Cookbook**<br><sub>v1.0.14</sub> | Every cooking recipe, region by region: which ones you have learned, which are still missing, who sells or teaches them and the cooking skill they ask for.<br><sub>Needs QuestieDB 1.1.7, which the manager installs with it (the version it's tested with).</sub> |
+| <img src="images/ToppCoreDB.png" width="48" height="48" alt=""><br>**Topp Core DB**<br><sub>v1.0.8</sub> | The shared database behind the Topp addons: what can be fished and where, every profession recipe with its reagents, the abilities creatures use, creatures and their spawns, loot, trainers, vendors, reputation, zones and gathering nodes. Other Topp addons look things up in it, so they all use the same data. It has no features of its own. |
+| <img src="images/ToppFishing.png" width="48" height="48" alt=""><br>**Topp Fishing**<br><sub>v1.8.8</sub> | Fishing made safe and easy. First press grabs your best fishing pole, the next press casts, and when you are done (or don't cast) your weapons are back in your hands automatically. |
+| <img src="images/ToppFishingLog.png" width="48" height="48" alt=""><br>**Topp Fishing Log**<br><sub>v1.0.32</sub> | A catalogue of everything you fish up. It remembers what you caught in which zone and how many, tells you when a catch is new for the zone, and shows what each zone's waters still hide. |
 | <img src="images/ToppNameplates.png" width="48" height="48" alt=""><br>**Topp Nameplates**<br><sub>v1.1.0</sub> | Read every fight at a glance. Nameplates show exact health, which enemies you need for your quests, and your combo points right where you are already looking. |
 | <img src="images/ToppPlayerMenu.png" width="48" height="48" alt=""><br>**Topp Player Menu**<br><sub>v1.4.0</sub> | Everything you want to do with another player, one right-click away: trade, invite, follow, whisper, emotes and more, straight from the game world. |
 | <img src="images/ToppPoison.png" width="48" height="48" alt=""><br>**Topp Poison**<br><sub>v1.1.0</sub> | For Rogues who would rather fight than fiddle. Apply your favourite poisons to both weapons with a single click, and see at a glance when they are about to wear off. |
-| <img src="images/ToppProfessions.png" width="48" height="48" alt=""><br>**Topp Professions**<br><sub>v1.1.8</sub> | Level your professions without the guesswork. See when each recipe stops giving skill-ups, your real chance of a skill-up on every craft, and a shopping list of the materials you need. |
+| <img src="images/ToppProfessions.png" width="48" height="48" alt=""><br>**Topp Professions**<br><sub>v1.1.11</sub> | Level your professions without the guesswork. See when each recipe stops giving skill-ups, your real chance of a skill-up on every craft, and a shopping list of the materials you need. |
 | <img src="images/ToppQoLTweaks.png" width="48" height="48" alt=""><br>**Topp QoL Tweaks**<br><sub>v1.0.2</sub> | A collection of small touches that make the game nicer to play, like your reagent bag opening together with your backpack, and a shower of flags when your party wishes you a happy birthday. |
 | <img src="images/ToppTalents.png" width="48" height="48" alt=""><br>**Topp Talents**<br><sub>v1.1.3</sub> | Spend your talent points with confidence. Get a recommended order for your class and spec, with clear marks right in the talent tree and a plan to follow as you level. |
+| <img src="images/ToppTreasure.png" width="48" height="48" alt=""><br>**Topp Treasure Hunt**<br><sub>v1.0.76</sub> | Every zone hides a buried treasure. Its map is torn in three, and each zone hides its pieces its own way: fishing, fighting humanoids, opening chests, following a rumour to the right person or hunting a rare. With the whole map a red cross shows where to dig. Party members with the addon share the pieces they find. |
 
 ## Questions
 
@@ -79,6 +83,6 @@ Yes. Every addon version has its own release under [Releases](https://github.com
 
 - **Topp Bestiary**: Field Guide Forever by cjber. License: GPL-3.0-or-later.
 - **Topp Talents**: Talent plans from Polestar (https://github.com/fitzforge/polestar, GPL-3.0-only), picks from foreverdb.net.
-- **QuestieDB** (https://github.com/Questie/QuestieDB): The quest and creature database by the Questie team, which Topp Bestiary reads its creatures from. The manager downloads it from its own releases. License: GPL-3.0.
+- **QuestieDB** (https://github.com/Questie/QuestieDB): The quest and creature database by the Questie team, which Topp Bestiary reads its creatures from and Topp Cookbook its recipe sources. The manager downloads it from its own releases. License: GPL-3.0.
 
-<sub>Updated 30 November 2026. Manager 1.3.10. This page is generated by the publish script.</sub>
+<sub>Updated 2 December 2026. Manager 1.3.10. This page is generated by the publish script.</sub>
